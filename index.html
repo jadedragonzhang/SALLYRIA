@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shenzhen Shenzhen Trading Co., Ltd. — Home &amp; Kitchen Small Appliances</title>
+<meta name="description" content="Shenzhen Shenzhen Trading Co., Ltd. is an independent e-commerce company operating its own storefront on Amazon.com in the home and kitchen small appliances category.">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --ink:#14212E;
+    --ink-soft:#4A5A66;
+    --line:#DCD8D0;
+    --bg:#FBFAF7;
+    --paper:#FFFFFF;
+    --accent:#1F5C4A;
+    --accent-soft:#EAF0EC;
+    --max:940px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Inter","Helvetica Neue",Arial,"Segoe UI",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.72;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+
+  /* ---------- header ---------- */
+  header.site{
+    border-bottom:1px solid var(--line);
+    background:var(--paper);
+  }
+  .site-inner{
+    display:flex;flex-wrap:wrap;gap:14px 28px;
+    align-items:baseline;justify-content:space-between;
+    padding:22px 0;
+  }
+  .site-name{
+    font-size:15px;font-weight:700;letter-spacing:.14em;
+    text-transform:uppercase;margin:0;line-height:1.5;
+  }
+  .site-loc{
+    font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--ink-soft);margin:4px 0 0;
+  }
+  nav.site ul{
+    display:flex;flex-wrap:wrap;gap:22px;
+    list-style:none;margin:0;padding:0;
+  }
+  nav.site a{
+    font-size:13px;letter-spacing:.05em;color:var(--ink-soft);
+    text-transform:uppercase;
+  }
+  nav.site a:hover{color:var(--accent);text-decoration:none;}
+
+  /* ---------- hero ---------- */
+  .hero{padding:76px 0 64px;background:var(--paper);border-bottom:1px solid var(--line);}
+  .hero h1{
+    font-size:clamp(28px,4.2vw,44px);
+    line-height:1.25;letter-spacing:-.01em;
+    margin:0 0 20px;font-weight:700;max-width:19em;
+  }
+  .hero p{
+    font-size:17px;color:var(--ink-soft);max-width:34em;margin:0;
+  }
+  .rule{
+    width:56px;height:3px;background:var(--accent);
+    margin:28px 0 0;border:0;
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:0;}
+  .eyebrow{
+    font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px;
+  }
+  h2{
+    font-size:clamp(21px,2.6vw,27px);line-height:1.35;
+    margin:0 0 22px;font-weight:700;letter-spacing:-.005em;
+  }
+  h3{
+    font-size:15px;margin:0 0 6px;font-weight:700;
+  }
+  p{margin:0 0 18px;}
+  p:last-child{margin-bottom:0;}
+  .lede{font-size:17px;}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:34px 48px;}
+  .cols li{margin-bottom:14px;}
+
+  ul.plain{list-style:none;margin:0;padding:0;}
+  ul.plain li{
+    padding:12px 0;border-top:1px solid var(--line);
+    display:flex;gap:16px;align-items:flex-start;
+  }
+  ul.plain li:last-child{border-bottom:1px solid var(--line);}
+  ul.plain .k{
+    flex:0 0 132px;font-size:13px;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--ink-soft);font-weight:700;
+    padding-top:2px;
+  }
+  ul.plain .v{flex:1;}
+
+  /* ---------- facts table ---------- */
+  table.facts{
+    width:100%;border-collapse:collapse;font-size:15px;
+    background:var(--paper);
+  }
+  table.facts th,table.facts td{
+    text-align:left;vertical-align:top;
+    padding:14px 16px;border:1px solid var(--line);
+  }
+  table.facts th{
+    width:32%;font-weight:700;font-size:12.5px;letter-spacing:.07em;
+    text-transform:uppercase;color:var(--ink-soft);background:#F5F3EE;
+  }
+
+  .note{
+    margin-top:24px;padding:18px 20px;border-left:3px solid var(--accent);
+    background:var(--accent-soft);font-size:14.5px;color:#28453B;
+  }
+  .note p{margin:0;}
+
+  /* ---------- privacy ---------- */
+  .privacy h3{margin-top:28px;color:var(--accent);}
+  .privacy h3:first-of-type{margin-top:0;}
+
+  /* ---------- footer ---------- */
+  footer.site{
+    background:var(--ink);color:#C9D2D8;padding:44px 0 38px;font-size:14px;
+  }
+  footer.site a{color:#FFFFFF;}
+  .foot-grid{
+    display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;
+    align-items:flex-start;
+  }
+  .foot-grid .name{
+    color:#FFFFFF;font-weight:700;letter-spacing:.12em;
+    text-transform:uppercase;font-size:13px;margin:0 0 8px;
+  }
+  .foot-grid p{margin:0;line-height:1.8;}
+  .disclaimer{
+    margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);
+    font-size:12.5px;color:#93A2AC;line-height:1.8;
+  }
+
+  @media (max-width:720px){
+    .cols{grid-template-columns:1fr;gap:0;}
+    .hero{padding:52px 0 44px;}
+    section{padding:48px 0;}
+    ul.plain .k{flex-basis:100%;padding-top:0;}
+    ul.plain li{flex-direction:column;gap:2px;}
+    table.facts th{width:40%;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap site-inner">
+    <div>
+      <p class="site-name">Shenzhen Shenzhen Trading Co., Ltd.</p>
+      <p class="site-loc">Shenzhen · Guangdong · China</p>
+    </div>
+    <nav class="site" aria-label="Site sections">
+      <ul>
+        <li><a href="#about">Company</a></li>
+        <li><a href="#operations">Operations</a></li>
+        <li><a href="#information">Company details</a></li>
+        <li><a href="#privacy">Privacy policy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="wrap">
+      <h1>Home and kitchen small appliances, sold on Amazon.com</h1>
+      <p>An independent e-commerce company based in Shenzhen, China. We source, list and fulfil our own products in the United States marketplace, and manage every part of the operation in-house.</p>
+      <hr class="rule">
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="wrap">
+      <p class="eyebrow">Company</p>
+      <h2>Who we are</h2>
+      <p class="lede">Shenzhen Shenzhen Trading Co., Ltd. is an e-commerce company registered in Shenzhen, Guangdong, China. We operate our own storefront on Amazon.com as a third-party seller in the home and kitchen small appliances category, with a product line that includes handheld electric milk frothers and drink-preparation accessories.</p>
+      <p>Our products are developed with domestic manufacturers and sold under the SALLYRIA product line. We hold no registered trademark of our own; our listings compete on product specification, reliability and customer support rather than on brand recognition.</p>
+      <p>The company is deliberately small. A team of fewer than ten people handles sourcing, listing management, inventory planning, pricing, customer service and financial reconciliation. Keeping these functions in-house is what allows us to respond quickly to demand changes and to keep full control over the data we hold.</p>
+    </div>
+  </section>
+
+  <!-- ================= OPERATIONS ================= -->
+  <section id="operations">
+    <div class="wrap">
+      <p class="eyebrow">Operations</p>
+      <h2>How we run the business</h2>
+      <p>All active SKUs are fulfilled through FBA, with inventory replenished from our supplier in Shenzhen roughly every 30 to 45 days. Rather than working from spreadsheets in Seller Central, we operate the business from a single internal system that we build and maintain ourselves.</p>
+
+      <div class="cols" style="margin-top:30px;">
+        <div>
+          <h3>Demand planning and replenishment</h3>
+          <p>Rolling sales and inventory data feed a 45-day demand forecast, which generates purchase orders for our supplier and shipment plans for each inbound run.</p>
+        </div>
+        <div>
+          <h3>Listing quality</h3>
+          <p>We monitor our own catalogue for suppressed or incomplete listings, and correct attributes, images and category placement before they affect visibility.</p>
+        </div>
+        <div>
+          <h3>Pricing and unit economics</h3>
+          <p>Every SKU carries a live calculation of net proceeds after referral fees, FBA fulfilment fees and inbound freight, which is the basis for all repricing decisions.</p>
+        </div>
+        <div>
+          <h3>Financial reconciliation</h3>
+          <p>Settlement reports are matched against order data each month to reconcile fees, refunds and reimbursements against recognised revenue.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <p><strong>Use of Amazon data.</strong> Our internal system connects to Amazon through the Selling Partner API, under a private application that we authorised ourselves. It reads only our own seller account: catalogue and listing attributes, orders, FBA inventory, competitive pricing and fee estimates, inbound shipment status, and settlement reports. We do not request, store or process buyer personally identifiable information — orders are keyed by Amazon order ID only. No Amazon data is sold, licensed, published or shared with any third party, and we do not provide analytics, reports or services to other sellers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COMPANY DETAILS ================= -->
+  <section id="information">
+    <div class="wrap">
+      <p class="eyebrow">Company details</p>
+      <h2>Registered information</h2>
+      <table class="facts">
+        <tbody>
+          <tr>
+            <th scope="row">Legal name</th>
+            <td>Shenzhen Shenzhen Trading Co., Ltd.</td>
+          </tr>
+          <tr>
+            <th scope="row">Registered address</th>
+            <td>Room 1507, Unit 1, Building 1, Zhongsheng Zhidi Mansion, No. 99 Longguan West Road, Gaofeng Community, Dalang Subdistrict, Longhua District, Shenzhen 518109, Guangdong, China</td>
+          </tr>
+          <tr>
+            <th scope="row">Business type</th>
+            <td>E-commerce retail — third-party seller on Amazon.com (United States marketplace)</td>
+          </tr>
+          <tr>
+            <th scope="row">Category</th>
+            <td>Home &amp; kitchen small appliances; drink-preparation accessories</td>
+          </tr>
+          <tr>
+            <th scope="row">Product line</th>
+            <td>SALLYRIA</td>
+          </tr>
+          <tr>
+            <th scope="row">Fulfilment</th>
+            <td>Fulfilled by Amazon (FBA)</td>
+          </tr>
+          <tr>
+            <th scope="row">Contact</th>
+            <td><a href="mailto:carefully9929@163.com">carefully9929@163.com</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= PRIVACY ================= -->
+  <section id="privacy" class="privacy">
+    <div class="wrap">
+      <p class="eyebrow">Privacy</p>
+      <h2>Privacy policy</h2>
+
+      <h3>Information we collect through this website</h3>
+      <p>This website is a static information page. We do not use cookies, analytics scripts, advertising pixels or any third-party tracking. We do not collect, log or store personal information from visitors. If you contact us by email, we receive only the information you choose to send, and we use it solely to reply to your enquiry.</p>
+
+      <h3>Business data</h3>
+      <p>Data relating to our own Amazon seller account — orders, inventory, listings, pricing, fees and settlement reports — is accessed through Amazon's official Selling Partner API and stored in encrypted form on servers located in mainland China. It is used exclusively for our internal operations: demand planning, listing maintenance, pricing and financial reconciliation. It is never sold, licensed, published or made available to any other organisation, and no buyer personally identifiable information is collected or retained.</p>
+
+      <h3>Disclosure</h3>
+      <p>We do not disclose business or customer information to third parties, except where we are legally required to do so by a competent authority.</p>
+
+      <h3>Retention</h3>
+      <p>Order and settlement records are retained for 24 months for accounting and reconciliation purposes and are then deleted. Enquiry emails are deleted once the matter is resolved.</p>
+
+      <h3>Contact</h3>
+      <p>Questions about this policy can be sent to <a href="mailto:carefully9929@163.com">carefully9929@163.com</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="name">Shenzhen Shenzhen Trading Co., Ltd.</p>
+        <p>Room 1507, Unit 1, Building 1, Zhongsheng Zhidi Mansion,<br>
+           No. 99 Longguan West Road, Gaofeng Community,<br>
+           Dalang Subdistrict, Longhua District,<br>
+           Shenzhen 518109, Guangdong, China</p>
+      </div>
+      <div>
+        <p class="name">Contact</p>
+        <p><a href="mailto:carefully9929@163.com">carefully9929@163.com</a></p>
+      </div>
+    </div>
+    <p class="disclaimer">
+      © <span id="yr">2026</span> Shenzhen Shenzhen Trading Co., Ltd. All rights reserved.<br>
+      We are an independent seller on Amazon.com. Amazon and Selling Partner API are trademarks of Amazon.com, Inc. or its affiliates. We are not affiliated with, endorsed by, or sponsored by Amazon.
+    </p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
